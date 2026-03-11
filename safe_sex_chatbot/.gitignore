@@ -1,0 +1,18 @@
+# --- บรรทัดที่สำคัญที่สุดที่ต้องเพิ่ม ---
+/build/
+/safe_sex_chatbot/build/
+.dart_tool/
+.pub/
+
+# --- ส่วนที่ก๊อปมาจาก android/.gitignore (ที่คุณส่งมา) ---
+.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+gradle-wrapper.jar
+key.properties
+**/*.keystore
+**/*.jks
